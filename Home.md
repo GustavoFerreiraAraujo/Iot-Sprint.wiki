@@ -1,0 +1,2 @@
+# Previsão de Preço do Bitcoin com LSTM
+Este projeto utiliza um modelo de rede neural LSTM (Long Short-Term Memory) para prever o preço do Bitcoin com base em dados históricos dos últimos 60 dias. O modelo é treinado para gerar previsões de preços futuros e também simula picos de alta e baixa para dias futuros.
