@@ -1,0 +1,2 @@
+# Introdução
+Este repositório contém um código para construir um modelo LSTM com o objetivo de prever o preço futuro do Bitcoin. Utilizando uma API pública para coletar dados históricos do Bitcoin, o modelo é treinado e validado com esses dados, gerando previsões para os próximos dias. Onde será implementada em um app
